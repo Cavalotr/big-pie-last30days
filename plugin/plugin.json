@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "big-pie-last30days",
+  "version": "0.1.0",
+  "description": "Research Roblox development and creator trends from recent community signals using the Last30Days engine.",
+  "author": { "name": "Big Pie Games" },
+  "repository": "https://github.com/Cavalotr/big-pie-last30days",
+  "license": "MIT",
+  "keywords": ["roblox", "research", "trends", "social listening", "game development"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Big Pie Last30Days",
+        "shortDescription": "Research Roblox trends",
+        "longDescription": "Research recent Roblox development, creator, community, and game-marketing signals. Produces evidence-based briefs for the Big Pie Games X content workflow.",
+        "developerName": "Big Pie Games",
+        "category": "Research",
+        "capabilities": [],
+        "defaultPrompt": "Research the latest Roblox development and creator trends relevant to Big Pie Games."
+      }
+    }
+  }
+}
