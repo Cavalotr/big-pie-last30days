@@ -1,0 +1,11 @@
+services:
+  big-pie-last30days:
+    build:
+      context: .
+      args:
+        LAST30DAYS_GIT_REF: ${LAST30DAYS_GIT_REF:-main}
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
